@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minyu Dong | Networking &amp; Distributed Computing</title>
+  <style>
+    :root { color-scheme: light; --ink: #15312c; --paper: #f5f5ed; --accent: #275b49; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 system-ui, sans-serif; }
+    main, header, footer { width: min(69rem, calc(100% - 3rem)); margin-inline: auto; }
+    header { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+             border-bottom: 1px solid #8ca599; padding: 1.5rem 0; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .hero { padding: clamp(3rem, 8vw, 7rem) 0; max-width: 52rem; }
+    h1, h2, h3 { line-height: 1.08; }
+    h1 { font: normal clamp(4rem, 12vw, 8rem)/.9 Georgia, serif; letter-spacing: -.065em; margin: .2em 0; }
+    h2 { font: normal 2.5rem Georgia, serif; margin: 0 0 .7em; }
+    .hero p { max-width: 38rem; margin-bottom: 0; }
+    .projects { padding: 2rem 0 3rem; border-top: 1px solid #8ca599; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    article { background: #e6ede4; border: 1px solid #c6d5ca; border-radius: 12px; padding: 1.25rem; }
+    article h3 { margin: 0 0 .6em; }
+    article p { margin: 0; }
+    footer { border-top: 1px solid #8ca599; padding: 1rem 0 2rem; }
+  </style>
+</head>
+<body>
+  <header><strong>Minyu Dong</strong><nav aria-label="Main"><a href="#coursework">Coursework</a></nav></header>
+  <main>
+    <section class="hero" aria-labelledby="about">
+      <h1 id="about">Minyu Dong</h1>
+      <p>I am studying networking and distributed computing. My coursework explores how applications move data across networks and how processing frameworks divide work.</p>
+    </section>
+    <section id="coursework" class="projects" aria-labelledby="projects">
+      <h2 id="projects">Coursework</h2>
+      <div class="grid">
+        <article><h3>Video streaming</h3><p>Compare how TCP and UDP deliver the same sequence of video frames.</p></article>
+        <article><h3>MapReduce</h3><p>Trace the path from an input document to per-word counts through mapping, grouping and reduction.</p></article>
+        <article><h3>Spark ML</h3><p>Build and evaluate a machine-learning pipeline with a held-out test set.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a href="https://github.com/fantasyd659-lang">GitHub profile</a></footer>
+</body>
+</html>
